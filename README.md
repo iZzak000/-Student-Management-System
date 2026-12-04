@@ -9,3 +9,5 @@ Feature status: Completed.
 
 Documentation updated by the development team.
 
+Feature 2: Add student email information.
+
